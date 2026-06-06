@@ -3,7 +3,6 @@
 Webová aplikace pro evidenci a správu smluv, klientů a poradců.  
 Aplikace umožňuje přehledné ukládání dat a zobrazení základních statistik.
 
----
 
 ## Funkce
 
@@ -15,7 +14,6 @@ Aplikace umožňuje přehledné ukládání dat a zobrazení základních statis
 - Správa poradců
 - Graf smluv podle institucí
 
----
 
 ## Použité technologie
 
@@ -25,7 +23,6 @@ Aplikace umožňuje přehledné ukládání dat a zobrazení základních statis
 - JavaScript
 - CSS
 
----
 
 ## Struktura aplikace
 
@@ -35,7 +32,6 @@ Aplikace umožňuje přehledné ukládání dat a zobrazení základních statis
 - Clients – správa klientů
 - Advisors – správa poradců
 
----
 
 ## Ukládání dat
 
